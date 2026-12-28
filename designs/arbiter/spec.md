@@ -1,0 +1,1 @@
+Four-way round-robin arbiter with registered one-hot grant. The search starts at the requester after the last one granted and wraps around. After reset, requester 0 has the highest priority. `busy` is high when any grant is active.

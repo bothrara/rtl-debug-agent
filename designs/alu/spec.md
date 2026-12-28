@@ -1,0 +1,1 @@
+16-bit registered ALU, one cycle latency. op 0 add, 1 subtract, 2 and, 3 or, 4 xor, 5 shift left by b[3:0], 6 logical shift right by b[3:0], 7 signed less-than. `carry` is the unsigned carry (add) or borrow (subtract), `overflow` is signed overflow; both are 0 for other ops. `zero` is high when the result is 0, including after reset.

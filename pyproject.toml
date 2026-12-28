@@ -1,0 +1,19 @@
+[project]
+name = "rtl-debug-agent"
+version = "0.1.0"
+description = "An LLM agent that finds and fixes bugs in SystemVerilog designs by running simulations"
+requires-python = ">=3.11"
+dependencies = ["langgraph>=1.0", "mcp>=2", "pyslang>=9", "pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["rtldebug"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

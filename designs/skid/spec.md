@@ -1,0 +1,1 @@
+Two-entry skid buffer with ready/valid handshakes on both sides. No data is lost, duplicated or reordered. While `out_valid` is high and `out_ready` is low, `out_data` must hold. `in_ready` is high when fewer than two items are stored.

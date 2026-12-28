@@ -1,0 +1,1 @@
+CRC-8 with polynomial 0x07, initial value 0, no reflection, one byte per cycle when `valid` is high. `init` clears the CRC and the byte count and has priority over `valid`. `count` is the number of bytes consumed, modulo 256.

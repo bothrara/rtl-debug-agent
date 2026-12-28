@@ -1,0 +1,1 @@
+Synchronous FIFO, 8 entries of 8 bits. `dout` always shows the oldest entry. Pushes while `full` and pops while `empty` are ignored. A push and a pop may happen in the same cycle. `level` is the number of stored entries (0 to 8).
